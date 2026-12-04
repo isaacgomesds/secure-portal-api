@@ -1,0 +1,11 @@
+@SecurePortal.Api_HostAddress = http://localhost:5191
+
+GET {{SecurePortal.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{SecurePortal.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

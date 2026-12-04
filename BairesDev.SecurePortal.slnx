@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/app/">
+    <Project Path="src/SecurePortal.Api/SecurePortal.Api.csproj" />
+    <Project Path="src/SecurePortal.Application/SecurePortal.Application.csproj" />
+    <Project Path="src/SecurePortal.Domain/SecurePortal.Domain.csproj" />
+    <Project Path="src/SecurePortal.Infrastructure/SecurePortal.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SecurePortal.Tests.Unit/SecurePortal.Tests.Unit.csproj" />
+  </Folder>
+</Solution>
